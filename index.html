@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitLearning Pro - Domina Git desde cero</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div class="container-app">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <h1 class="logo">GitLearning Pro</h1>
+                <p class="tagline">Domina Git</p>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#dashboard" class="nav-item active" data-section="dashboard">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#lessons" class="nav-item" data-section="lessons">
+                    <span class="icon">📚</span>
+                    <span>Lecciones</span>
+                </a>
+                <a href="#quizzes" class="nav-item" data-section="quizzes">
+                    <span class="icon">🧠</span>
+                    <span>Quizzes</span>
+                </a>
+                <a href="#videos" class="nav-item" data-section="videos">
+                    <span class="icon">🎬</span>
+                    <span>Videos</span>
+                </a>
+                <a href="#glossary" class="nav-item" data-section="glossary">
+                    <span class="icon">📖</span>
+                    <span>Glosario</span>
+                </a>
+                <a href="#profile" class="nav-item" data-section="profile">
+                    <span class="icon">👤</span>
+                    <span>Mi Perfil</span>
+                </a>
+                <a href="#about" class="nav-item" data-section="about">
+                    <span class="icon">ℹ️</span>
+                    <span>Acerca de</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h2 id="section-title">Dashboard</h2>
+                <div class="user-info">
+                    <span class="user-name">Usuario</span>
+                    <div class="avatar">U</div>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content-area">
+                <!-- Dashboard Section -->
+                <section id="dashboard-section" class="section active">
+                    <div class="dashboard-grid">
+                        <!-- Lecciones Card -->
+                        <div class="card">
+                            <div class="card-icon">📚</div>
+                            <h3>Lecciones</h3>
+                            <p>Aprende los conceptos fundamentales de Git</p>
+                            <div class="card-stats">
+                                <span class="stat-number">8</span>
+                                <span class="stat-label">Lecciones</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="navigateTo('lessons')">Ir a Lecciones</button>
+                        </div>
+
+                        <!-- Quizzes Card -->
+                        <div class="card">
+                            <div class="card-icon">🧠</div>
+                            <h3>Quizzes</h3>
+                            <p>Prueba tus conocimientos con preguntas interactivas</p>
+                            <div class="card-stats">
+                                <span class="stat-number">40</span>
+                                <span class="stat-label">Preguntas</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="navigateTo('quizzes')">Ir a Quizzes</button>
+                        </div>
+
+                        <!-- Videos Card -->
+                        <div class="card">
+                            <div class="card-icon">🎬</div>
+                            <h3>Videos</h3>
+                            <p>Tutoriales en video sobre Git</p>
+                            <div class="card-stats">
+                                <span class="stat-number">8</span>
+                                <span class="stat-label">Videos</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="navigateTo('videos')">Ir a Videos</button>
+                        </div>
+
+                        <!-- Glosario Card -->
+                        <div class="card">
+                            <div class="card-icon">📖</div>
+                            <h3>Glosario</h3>
+                            <p>Definiciones y conceptos clave de Git</p>
+                            <div class="card-stats">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Términos</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="navigateTo('glossary')">Ir a Glosario</button>
+                        </div>
+
+                        <!-- Perfil Card -->
+                        <div class="card">
+                            <div class="card-icon">👤</div>
+                            <h3>Mi Perfil</h3>
+                            <p>Visualiza tu progreso y estadísticas</p>
+                            <div class="card-stats">
+                                <span class="stat-label">Seguimiento</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="navigateTo('profile')">Ver Perfil</button>
+                        </div>
+
+                        <!-- Acerca de Card -->
+                        <div class="card">
+                            <div class="card-icon">ℹ️</div>
+                            <h3>Acerca de</h3>
+                            <p>Información sobre GitLearning Pro</p>
+                            <div class="card-stats">
+                                <span class="stat-label">v1.0</span>
+                            </div>
+                            <button class="btn btn-primary" onclick="navigateTo('about')">Leer más</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Lecciones Section -->
+                <section id="lessons-section" class="section">
+                    <h2>📚 Lecciones</h2>
+                    <p class="section-subtitle">Aprende los conceptos fundamentales de Git</p>
+                    <div class="lessons-list">
+                        <div class="lesson-item">
+                            <div class="lesson-number">1</div>
+                            <div class="lesson-content">
+                                <h4>Introducción a Git</h4>
+                                <p>Conceptos básicos y por qué usar Git</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 100%"></div>
+                                </div>
+                                <span class="progress-text">Completado</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">2</div>
+                            <div class="lesson-content">
+                                <h4>Instalación y Configuración</h4>
+                                <p>Configura Git en tu sistema</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 100%"></div>
+                                </div>
+                                <span class="progress-text">Completado</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">3</div>
+                            <div class="lesson-content">
+                                <h4>Comandos Básicos</h4>
+                                <p>Aprende los comandos esenciales de Git</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                                <span class="progress-text">En progreso (75%)</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">4</div>
+                            <div class="lesson-content">
+                                <h4>Ramas y Merges</h4>
+                                <p>Trabaja con ramas en Git</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 50%"></div>
+                                </div>
+                                <span class="progress-text">En progreso (50%)</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">5</div>
+                            <div class="lesson-content">
+                                <h4>Remoto y Colaboración</h4>
+                                <p>Trabaja con repositorios remotos</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">No iniciado</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">6</div>
+                            <div class="lesson-content">
+                                <h4>Resolución de Conflictos</h4>
+                                <p>Resuelve conflictos en Git</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">No iniciado</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">7</div>
+                            <div class="lesson-content">
+                                <h4>Flujos de Trabajo</h4>
+                                <p>Aprende diferentes flujos de trabajo con Git</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">No iniciado</span>
+                            </div>
+                        </div>
+                        <div class="lesson-item">
+                            <div class="lesson-number">8</div>
+                            <div class="lesson-content">
+                                <h4>Casos Avanzados</h4>
+                                <p>Técnicas avanzadas en Git</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">No iniciado</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quizzes Section -->
+                <section id="quizzes-section" class="section">
+                    <h2>🧠 Quizzes</h2>
+                    <p class="section-subtitle">Prueba tus conocimientos con preguntas interactivas</p>
+                    <div class="quizzes-grid">
+                        <div class="quiz-card">
+                            <h4>Quiz 1: Conceptos Básicos</h4>
+                            <p>10 preguntas</p>
+                            <div class="quiz-score">8/10</div>
+                            <button class="btn btn-secondary">Repetir</button>
+                        </div>
+                        <div class="quiz-card">
+                            <h4>Quiz 2: Comandos Git</h4>
+                            <p>10 preguntas</p>
+                            <div class="quiz-score">9/10</div>
+                            <button class="btn btn-secondary">Repetir</button>
+                        </div>
+                        <div class="quiz-card">
+                            <h4>Quiz 3: Ramas</h4>
+                            <p>10 preguntas</p>
+                            <div class="quiz-score">7/10</div>
+                            <button class="btn btn-secondary">Repetir</button>
+                        </div>
+                        <div class="quiz-card">
+                            <h4>Quiz 4: Remoto</h4>
+                            <p>10 preguntas</p>
+                            <div class="quiz-score">-</div>
+                            <button class="btn btn-primary">Comenzar</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Videos Section -->
+                <section id="videos-section" class="section">
+                    <h2>🎬 Videos</h2>
+                    <p class="section-subtitle">Tutoriales en video sobre Git</p>
+                    <div class="videos-grid">
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>¿Qué es Git?</h4>
+                            <p>Introducción a Git y control de versiones</p>
+                            <span class="duration">5:30</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>Instalación de Git</h4>
+                            <p>Paso a paso para instalar Git</p>
+                            <span class="duration">8:15</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>Comandos Básicos</h4>
+                            <p>Git add, commit, push y pull</p>
+                            <span class="duration">12:45</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>Trabajando con Ramas</h4>
+                            <p>Crear y mergear ramas</p>
+                            <span class="duration">15:20</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>GitHub - Primeros Pasos</h4>
+                            <p>Cómo usar GitHub con Git</p>
+                            <span class="duration">10:00</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>Resolviendo Conflictos</h4>
+                            <p>Cómo resolver conflictos en merges</p>
+                            <span class="duration">18:30</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>Flujo Git-Flow</h4>
+                            <p>Aprende el flujo Git-Flow</p>
+                            <span class="duration">14:00</span>
+                        </div>
+                        <div class="video-card">
+                            <div class="video-thumbnail">
+                                <span class="play-icon">▶</span>
+                            </div>
+                            <h4>Técnicas Avanzadas</h4>
+                            <p>Rebase, cherry-pick y más</p>
+                            <span class="duration">20:15</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Glosario Section -->
+                <section id="glossary-section" class="section">
+                    <h2>📖 Glosario</h2>
+                    <p class="section-subtitle">Definiciones y conceptos clave de Git</p>
+                    <div class="glossary-list">
+                        <div class="glossary-item">
+                            <h4>Repository (Repositorio)</h4>
+                            <p>Un directorio que contiene tu proyecto y toda su historia de cambios.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Commit</h4>
+                            <p>Una instantánea de tus cambios guardados en el repositorio con un mensaje descriptivo.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Branch (Rama)</h4>
+                            <p>Una línea independiente de desarrollo que te permite trabajar sin afectar la rama principal.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Merge</h4>
+                            <p>La acción de combinar cambios de una rama a otra.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Push</h4>
+                            <p>Enviar tus commits locales a un repositorio remoto.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Pull</h4>
+                            <p>Descargar cambios desde un repositorio remoto a tu máquina local.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Clone</h4>
+                            <p>Crear una copia local de un repositorio remoto.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Fork</h4>
+                            <p>Crear una copia independiente de un repositorio en tu cuenta.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Pull Request</h4>
+                            <p>Una solicitud para revisar y fusionar cambios de una rama a otra.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Conflict (Conflicto)</h4>
+                            <p>Cuando Git no puede automáticamente resolver diferencias entre versiones.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>Staging Area</h4>
+                            <p>El área donde preparas los cambios antes de hacer un commit.</p>
+                        </div>
+                        <div class="glossary-item">
+                            <h4>HEAD</h4>
+                            <p>Referencia al último commit de la rama actual.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Profile Section -->
+                <section id="profile-section" class="section">
+                    <h2>👤 Mi Perfil</h2>
+                    <p class="section-subtitle">Visualiza tu progreso y estadísticas</p>
+                    <div class="profile-container">
+                        <div class="profile-header">
+                            <div class="profile-avatar">U</div>
+                            <div class="profile-info">
+                                <h3>Usuario</h3>
+                                <p>usuario@email.com</p>
+                            </div>
+                        </div>
+
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <h4>Lecciones Completadas</h4>
+                                <div class="stat-value">2/8</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 25%"></div>
+                                </div>
+                            </div>
+                            <div class="stat-box">
+                                <h4>Quizzes Realizados</h4>
+                                <div class="stat-value">3/4</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="stat-box">
+                                <h4>Puntuación Promedio</h4>
+                                <div class="stat-value">8.0/10</div>
+                                <p class="stat-subtitle">Excelente desempeño</p>
+                            </div>
+                            <div class="stat-box">
+                                <h4>Videos Vistos</h4>
+                                <div class="stat-value">5/8</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 62.5%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="achievements-section">
+                            <h3>Logros Desbloqueados</h3>
+                            <div class="achievements-grid">
+                                <div class="achievement">
+                                    <span class="achievement-icon">🏆</span>
+                                    <span class="achievement-name">Primer Paso</span>
+                                </div>
+                                <div class="achievement">
+                                    <span class="achievement-icon">⭐</span>
+                                    <span class="achievement-name">Quiz Master</span>
+                                </div>
+                                <div class="achievement">
+                                    <span class="achievement-icon">🎯</span>
+                                    <span class="achievement-name">Estudiante Dedicado</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- About Section -->
+                <section id="about-section" class="section">
+                    <h2>ℹ️ Acerca de GitLearning Pro</h2>
+                    <div class="about-content">
+                        <div class="about-box">
+                            <h3>Versión</h3>
+                            <p><strong>v1.0</strong> - Lanzamiento Inicial</p>
+                        </div>
+
+                        <div class="about-box">
+                            <h3>¿Qué es GitLearning Pro?</h3>
+                            <p>GitLearning Pro es una plataforma educativa completa diseñada para enseñarte Git desde los conceptos básicos hasta técnicas avanzadas. Con lecciones interactivas, quizzes, videos tutoriales y un glosario completo, tendrás todo lo que necesitas para dominar el control de versiones.</p>
+                        </div>
+
+                        <div class="about-box">
+                            <h3>Características</h3>
+                            <ul class="features-list">
+                                <li>📚 8 Lecciones estructuradas</li>
+                                <li>🧠 40 Preguntas en quizzes interactivos</li>
+                                <li>🎬 8 Videos tutoriales en HD</li>
+                                <li>📖 50+ términos en el glosario</li>
+                                <li>👤 Seguimiento del progreso personal</li>
+                                <li>🏆 Sistema de logros</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-box">
+                            <h3>¿Para quién es?</h3>
+                            <p>GitLearning Pro está diseñado para:</p>
+                            <ul class="features-list">
+                                <li>Principiantes sin experiencia en Git</li>
+                                <li>Desarrolladores que quieren mejorar sus habilidades</li>
+                                <li>Equipos que buscan capacitarse en control de versiones</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-box">
+                            <h3>Contáctanos</h3>
+                            <p>¿Preguntas o sugerencias? Nos encantaría escucharte.</p>
+                            <p><strong>Email:</strong> info@gitlearningpro.com</p>
+                            <p><strong>Web:</strong> www.gitlearningpro.com</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
